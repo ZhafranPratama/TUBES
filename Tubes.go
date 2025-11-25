@@ -282,3 +282,7 @@ func sortDurasi(A workout, n int) {
 	fmt.Println("Data terurut dari durasi workout paling cepat hingga paling lama: ")
 	showData(A, n) // menampilkan data yang sudah terurut
 }
+
+func cobainGit(){
+	fmt.Println("Nyoba doang")
+}
